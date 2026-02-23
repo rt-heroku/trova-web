@@ -8,7 +8,7 @@ import type { ApiResponse, Thread, Message, CreateMessageInput } from "@/types";
 // ---------------------------------------------------------------------------
 
 async function fetchThreads(): Promise<Thread[]> {
-  const res = await fetch("/api/threads");
+  const res = await fetch("/api/messages/threads");
   if (!res.ok) throw new Error(`Threads fetch failed: ${res.status}`);
   const json: ApiResponse<Thread[]> = await res.json();
   if (!json.success || !json.data) throw new Error(json.error?.message ?? "Failed");
@@ -35,7 +35,7 @@ export function useThreads() {
 // ---------------------------------------------------------------------------
 
 async function fetchMessages(threadId: string): Promise<Message[]> {
-  const res = await fetch(`/api/threads/${threadId}/messages`);
+  const res = await fetch(`/api/messages/threads/${threadId}`);
   if (!res.ok) throw new Error(`Messages fetch failed: ${res.status}`);
   const json: ApiResponse<Message[]> = await res.json();
   if (!json.success || !json.data) throw new Error(json.error?.message ?? "Failed");
@@ -54,7 +54,7 @@ export function useThread(threadId: string | undefined) {
 
   const sendMutation = useMutation({
     mutationFn: async (input: Omit<CreateMessageInput, "threadId">) => {
-      const res = await fetch(`/api/threads/${threadId}/messages`, {
+      const res = await fetch(`/api/messages/threads/${threadId}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...input, threadId }),

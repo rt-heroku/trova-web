@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#C4A265"/>
+  <g transform="translate(100, 100)">
+    <!-- Heart -->
+    <path d="M 0 5 C -15 -10 -28 -10 -28 -2 C -28 8 -15 18 0 28 C 15 18 28 8 28 -2 C 28 -10 15 -10 0 5 Z" fill="white" stroke="white" stroke-width="1"/>
+  </g>
+</svg>

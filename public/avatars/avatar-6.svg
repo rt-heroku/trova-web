@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#C4A265"/>
+  <g transform="translate(100, 100)">
+    <!-- Compass -->
+    <circle cx="0" cy="0" r="25" fill="none" stroke="white" stroke-width="2"/>
+    <path d="M 0 -20 L 5 0 L 0 25 L -5 0 Z" fill="white"/>
+    <circle cx="0" cy="0" r="4" fill="#C4A265"/>
+    <line x1="0" y1="-25" x2="0" y2="-30" stroke="white" stroke-width="1.5"/>
+  </g>
+</svg>

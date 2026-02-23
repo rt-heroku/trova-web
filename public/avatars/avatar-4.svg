@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#C4A265"/>
+  <g transform="translate(100, 100)">
+    <!-- Star -->
+    <path d="M 0 -28 L 8 -10 L 28 -8 L 12 6 L 18 26 L 0 14 L -18 26 L -12 6 L -28 -8 L -8 -10 Z" fill="white" stroke="white" stroke-width="1"/>
+  </g>
+</svg>

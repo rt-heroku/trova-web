@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#C4A265"/>
+  <g transform="translate(100, 100)">
+    <!-- Crown -->
+    <path d="M -25 10 L -15 -15 L -5 0 L 0 -20 L 5 0 L 15 -15 L 25 10 Z" fill="white" stroke="white" stroke-width="1"/>
+    <path d="M -25 10 L 25 10" stroke="white" stroke-width="2"/>
+    <circle cx="-5" cy="-15" r="3" fill="white"/>
+    <circle cx="5" cy="-15" r="3" fill="white"/>
+  </g>
+</svg>

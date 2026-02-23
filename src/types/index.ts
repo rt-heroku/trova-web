@@ -67,7 +67,7 @@ export interface Pagination {
   page: number;
   limit: number;
   total: number;
-  hasMore: boolean;
+  totalPages: number;
 }
 
 // ---------------------------------------------------------------------------

@@ -119,6 +119,7 @@ export const updateProfileSchema = z.object({
     .max(50, "Display name must be at most 50 characters")
     .optional(),
   bio: z.string().max(300, "Bio must be at most 300 characters").optional(),
+  location: z.string().max(100, "Location must be at most 100 characters").optional(),
   avatarUrl: z.string().url("Invalid avatar URL").optional(),
 });
 

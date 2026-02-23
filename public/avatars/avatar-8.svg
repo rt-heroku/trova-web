@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="100" fill="#C4A265"/>
+  <g transform="translate(100, 100)">
+    <!-- Flame -->
+    <path d="M 0 -10 Q -8 5 -5 18 Q 0 12 5 18 Q 8 5 0 -10 Z" fill="white" stroke="white" stroke-width="1"/>
+    <path d="M -2 0 Q -4 8 -2 14 Q 0 10 2 14 Q 4 8 2 0" fill="#C4A265"/>
+  </g>
+</svg>

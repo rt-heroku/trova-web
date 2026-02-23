@@ -19,7 +19,7 @@ async function fetchFeedPage(
   if (filters.maxPrice !== undefined) params.set("maxPrice", String(filters.maxPrice));
   if (filters.sort) params.set("sort", filters.sort);
 
-  const res = await fetch(`/api/feed?${params.toString()}`);
+  const res = await fetch(`/api/products?${params.toString()}`);
   if (!res.ok) {
     throw new Error(`Feed fetch failed: ${res.status}`);
   }
@@ -38,8 +38,9 @@ export function useFeed(filters: FeedFilters = {}) {
     queryFn: ({ pageParam }) => fetchFeedPage(filters, pageParam),
     initialPageParam: 1,
     getNextPageParam: (lastPage) => {
-      if (lastPage.pagination.hasMore) {
-        return lastPage.pagination.page + 1;
+      const { page, totalPages } = lastPage.pagination;
+      if (page < totalPages) {
+        return page + 1;
       }
       return undefined;
     },
